@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="thumbnail.png" alt="Project Banner" />
+  <img src="https://raw.githubusercontent.com/CodeExplorerRay/MentorAI/refs/heads/main/thumbnail.png" alt="Project Banner" />
 </p>
 
 # Personalized Learning Mentor: MentorAI 🎓
