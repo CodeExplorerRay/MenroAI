@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="thumbnail.svg" alt="Project Banner" />
+  <img src="thumbnail.png" alt="Project Banner" />
 </p>
 
 # Personalized Learning Mentor: MentorAI 🎓
